@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заявка – Интернет-магазин семян безумного Дэйва</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Заявка – Интернет-магазин семян безумного Дэйва">
+    <meta property="og:description" content="Учебный frontend-проект интернет-магазин семян безумного Дэйва.">
+</head>
+<body>
+
+    <header>
+        <div class="site-header">
+            <a class="site-logo" href="index.html">
+                <img src="images/plants_vs_zombies.png" alt="ShopProject" class="site-logo__img">
+            </a>
+            <nav class="site-nav" aria-label="Основная навигация">
+                <ul class="site-nav__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="index.html#advantages">Преимущества</a></li>
+                    <li><a href="index.html#popular">Популярные семена</a></li>
+                    <li><a href="index.html#contacts">Обратная связь</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a>
+            <span>Заявка</span>
+        </nav>
+
+        <section class="section">
+            <h1>Оформление заявки</h1>
+
+            <form class="filters-form order-form" action="#" method="post" novalidate>
+
+                <div class="form-field">
+                    <label for="order-name">Ваше имя *</label>
+                    <input id="order-name" name="name" type="text" placeholder="Введите ваше имя" minlength="2" autocomplete="given-name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="order-phone">Телефон *</label>
+                    <input id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (900) 000-00-00" pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" required>
+                    <small>Формат: +7 (900) 000-00-00</small>
+                </div>
+
+                <div class="form-field">
+                    <label for="order-product">Выберите товар</label>
+                    <select id="order-product" name="product" required>
+                        <option value="">Выберите...</option>
+                        <option value="sunflower">Подсолнух</option>
+                        <option value="peashooter">Горохострел</option>
+                        <option value="chomper">Чомпер</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="order-comment">Комментарий</label>
+                    <textarea id="order-comment" name="comment" rows="4" placeholder="Укажите дополнительную информацию"></textarea>
+                </div>
+
+                <div class="form-field form-field--checkbox">
+                    <label>
+                        <input id="order-agreement" name="agreement" type="checkbox" required>
+                        Я согласен на обработку персональных данных *
+                    </label>
+                </div>
+
+                <button class="button" type="submit">Отправить заявку</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="contacts">
+        <p>&copy; 2026 Учебный проект. Все права защищены корпорацией Bloom&Doom.</p>
+        <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+    </footer>
+
+</body>
+</html>
